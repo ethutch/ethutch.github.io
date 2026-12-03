@@ -565,8 +565,9 @@
 
                 <div class="diagram-caption">
                     <strong>Executive Architectural Overview:</strong> This platform demonstrates a resilient distributed transaction loop. Domain updates originate from the <code>northwind-api-server</code> (Spring Boot 3 REST API), 
-                    execute atomic writes to PostgreSQL, get polled asynchronously by <code>outbox_kafka_pipeline</code>, post at least once to Apache Kafka validated by Apicurio Registry, 
-                    and fan out to heterogeneous storage engines (MongoDB & AWS Lambda DynamoDB).
+                    execute atomic writes to PostgreSQL, get polled asynchronously by <code>outbox_kafka_pipeline</code>, post at least once to Apache Kafka validated by Apicurio Registry,and fan out to heterogeneous storage engines (MongoDB & AWS Lambda DynamoDB).
+                    <p><br>
+                    Grafana provides dashboards for health and metrics collected by Prometheus exporters.
                 </div>
             </div>
         </section>
